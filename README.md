@@ -14,6 +14,15 @@ Warehouse managers at mid-sized logistics companies are operating without real-t
 **Workforce Productivity** — Compare picks-per-hour across shifts and operators.
 **Automated Alerts** — Surface critical issues without manual checking.
 
+  # DAX Measures Built
+- Total Revenue, COGS, Gross Profit, Gross Profit Margin %
+- OTIF Rate, Order Accuracy Rate, Shrinkage Rate
+- Inventory Turnover, Total Stock Value
+- Avg Picks Per Hour, PPH Target Gap
+- Dead Stock Count, Below Reorder Count
+- ABC Classification (calculated column)
+- Stock Alert Flag (calculated column)
+  
 # Analysis
 <img width="847" height="344" alt="Warehouse Visual 1" src="https://github.com/user-attachments/assets/1ef4030c-de01-44fa-ac87-4d1cdea8308c" />
 * OTIF of 96.8% and Shrinkage of 0.9% both beat targets. Order fulfillment and loss prevention are working.
@@ -57,14 +66,7 @@ verification at pick station level.
 All three shifts averaging 82-83 picks/hr against an 84 target. No single shift is hitting the benchmark.
 **Action**: Investigate pick path routing and zone layout. Review whether slotting of A-class items is optimised for speed.
 
-  # DAX Measures Built
-- Total Revenue, COGS, Gross Profit, Gross Profit Margin %
-- OTIF Rate, Order Accuracy Rate, Shrinkage Rate
-- Inventory Turnover, Total Stock Value
-- Avg Picks Per Hour, PPH Target Gap
-- Dead Stock Count, Below Reorder Count
-- ABC Classification (calculated column)
-- Stock Alert Flag (calculated column)
+
 
   
 
