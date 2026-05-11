@@ -40,7 +40,7 @@ At 2.4x against a 6x target, stock is moving too slowly. Capital is tied up in s
 4 SKUs have had zero movement for 60+ days. Plasters In Tin Circus Parade has not moved in 143 days.
 **Action**: Flag for supplier return or markdown clearance. Free up Zone D space for faster-moving items.
 
-  * Zone B Drives Revenue
+* Zone B Drives Revenue
 Zone B generates £231K of total revenue — significantly ahead of Zones A, C and D combined.
 **Action**: Prioritise Zone B slotting with high-velocity A-class items. Ensure adequate staffing allocation to this zone.
 
@@ -48,7 +48,7 @@ Zone B generates £231K of total revenue — significantly ahead of Zones A, C a
 OTIF of 96.8% and Shrinkage of 0.9% both beat targets. Order fulfillment and loss prevention are working.
 **Action**: Maintain current processes. Document and replicate these practices across other operational areas.
 
-  *Order Accuracy Slightly Below Target
+* Order Accuracy Slightly Below Target
 97.0% accuracy against a 98% target indicates occasional pick errors that need monitoring.
 **Action**: Review pick error patterns by operator and shift. Consider barcode 
 verification at pick station level.
